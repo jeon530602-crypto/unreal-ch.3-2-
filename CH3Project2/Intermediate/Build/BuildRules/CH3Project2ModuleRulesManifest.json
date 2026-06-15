@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Unreal\\CH3Project2\\Source\\CH3Project2\\CH3Project2.Build.cs",
+		"C:\\Unreal\\CH3Project2\\Source\\CH3Project2.Target.cs",
+		"C:\\Unreal\\CH3Project2\\Source\\CH3Project2Editor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}

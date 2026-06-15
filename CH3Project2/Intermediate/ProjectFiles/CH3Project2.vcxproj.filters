@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\CH3Project2.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\CH3Project2.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\CH3Project2Editor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\CH3Project2">
+      <UniqueIdentifier>{464FEBFF-653E-3A28-B5AF-B35DD594C46D}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\CH3Project2\CH3Project2.Build.cs">
+      <Filter>Source\CH3Project2</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\CH3Project2\CH3Project2.cpp">
+      <Filter>Source\CH3Project2</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\CH3Project2\CH3Project2.h">
+      <Filter>Source\CH3Project2</Filter>
+    </ClCompile>
+    <Filter Include="Source\CH3Project2\Private">
+      <UniqueIdentifier>{9CB94189-8E1A-3697-B649-C166746C6B23}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\CH3Project2\Private\CH3Project2GameMode.cpp">
+      <Filter>Source\CH3Project2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\CH3Project2\Private\CH3Project2Pawn.cpp">
+      <Filter>Source\CH3Project2\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\CH3Project2\Private\CH3Project2PlayerController.cpp">
+      <Filter>Source\CH3Project2\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\CH3Project2\Public">
+      <UniqueIdentifier>{B458E785-B936-3AB5-AC68-9EE3298F4617}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\CH3Project2\Public\CH3Project2GameMode.h">
+      <Filter>Source\CH3Project2\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\CH3Project2\Public\CH3Project2Pawn.h">
+      <Filter>Source\CH3Project2\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\CH3Project2\Public\CH3Project2PlayerController.h">
+      <Filter>Source\CH3Project2\Public</Filter>
+    </ClCompile>
+    <Filter Include="Source\CH3Project2\TP_ThirdPerson">
+      <UniqueIdentifier>{BEBC30C3-80C3-3A9B-83B9-3C1E88FBA176}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\CH3Project2\TP_ThirdPerson\TP_ThirdPersonCharacter.cpp">
+      <Filter>Source\CH3Project2\TP_ThirdPerson</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\CH3Project2\TP_ThirdPerson\TP_ThirdPersonCharacter.h">
+      <Filter>Source\CH3Project2\TP_ThirdPerson</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\CH3Project2\TP_ThirdPerson\TP_ThirdPersonGameMode.cpp">
+      <Filter>Source\CH3Project2\TP_ThirdPerson</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\CH3Project2\TP_ThirdPerson\TP_ThirdPersonGameMode.h">
+      <Filter>Source\CH3Project2\TP_ThirdPerson</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

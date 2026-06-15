@@ -1,0 +1,19 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Unreal/CH3Project2/Content/Maps/MainMap.umap",
+				"C:/Unreal/CH3Project2/Content/BluePrints/BP_CH3Project2GameMode.uasset",
+				"C:/Unreal/CH3Project2/Content/BluePrints/BP_CH3Project2Pawn.uasset",
+				"C:/Unreal/CH3Project2/Content/BluePrints/BP_CH3Project2PlayerController.uasset",
+				"C:/Unreal/CH3Project2/Content/Inputs/IA_Move.uasset",
+				"C:/Unreal/CH3Project2/Content/Inputs/IA_Look.uasset",
+				"C:/Unreal/CH3Project2/Content/Inputs/IMC_Pawn.uasset",
+				"C:/Unreal/CH3Project2/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset"
+			]
+		}
+	]
+}
